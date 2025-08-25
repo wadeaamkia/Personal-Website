@@ -1,0 +1,168 @@
+
+html {
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.flex-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #DEE8CE;
+    background-image: url(../images/bg3.gif);
+}
+
+img[alt="avatar-profil-picture"] {
+    border-radius: 50%;
+    height: 200px
+}
+
+.flex-top > div > p {
+    text-align: center;
+    width: 500px;
+}
+
+.color1 {
+    height: 200px;
+    background-image: linear-gradient( to bottom, #F2E1D3, #C5B0CD);
+}
+
+
+.grid-top {
+    display: grid;
+    grid-template-columns:  1fr 540px 1fr 540px 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    background-color: #C5B0CD;
+    
+}
+.work {
+    grid-area: 1 / 2 / 2 / 3;
+}
+
+.Education {
+    grid-area: 1 / 4 / 2 / 5 ;
+}
+
+.it {
+    grid-area: 2 / 2 / 3 / 3;
+}
+
+.lang {
+    grid-area: 2 / 4 / 3 / 5;
+}
+
+.grid-top>div {
+    background-color: #F0F1F5;
+    border: 2px solid rgb(191, 231, 239);
+    border-radius: 05%;
+    margin: 1rem;
+    box-shadow: 10px 10px 10px rgb(191, 231, 239);
+ 
+}
+
+h2 {
+    text-align: center;
+}
+
+.color2 {
+    height: 200px;
+    background-image: linear-gradient( to bottom, #C5B0CD, #415E72 );
+}
+
+
+h3 {
+    height: 150px;
+    margin: 0;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    color: white;
+}
+
+.flex-about {
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    background-color: #415E72;
+    color: white;
+    text-align: center;
+}
+
+.flex-about> div > img {
+    height: 300px;
+    border-radius: 50%;
+}
+
+.color3 {
+    height: 120px;
+    background-image: linear-gradient( to bottom, #415E72, #17313E  );
+
+}
+
+footer {
+    color: white;
+    background-color: #17313E;
+    height: 75px;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+img[alt="github-link-icon"] {
+    height: 35px;
+}
+
+img[alt="instagram-link-icon"] {
+    height: 35px;
+}
+
+img[alt=facebook-link-icon] {
+    height: 35px;
+
+}
+
+
+
+@media (max-width: 1080px) {
+
+img[alt="avatar-profil-picture"] {
+    height: 150px;
+}
+
+.flex-top > div > p {
+    width: auto;
+    padding: 20px;
+}
+
+.color1, .color2, .color3 {
+    height: 100px;
+}
+
+
+.grid-top {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.grid-top>div>ul {
+    margin: 13px;
+}
+
+h3 {
+    align-items: center;
+}
+.flex-about {
+    flex-direction: column;
+}
+
+.flex-about>div>img {
+    height: 150px;
+}
+
+}
